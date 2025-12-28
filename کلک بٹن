@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gift Hub Video</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      background-color: #f4f4f4;
+    }
+    h2 {
+      color: #333;
+    }
+    p {
+      color: #555;
+      font-size: 16px;
+      margin: 20px 0 30px 0;
+    }
+    .watch-button {
+      background-color: #ff0000; /* Red button */
+      color: white;
+      padding: 18px 50px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .watch-button:hover {
+      background-color: #cc0000;
+    }
+    .arrow {
+      font-size: 22px;
+      margin-left: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>🎬 Gift Hub ویڈیو</h2>
+<p>خبر کی تفصیل دیکھنے کے لیے "یہاں کلک کریں"</p>
+
+<!-- Watch Video Button with Down Arrow -->
+<a href="https://www.effectivegatecpm.com/e4kvetii?key=4ff6d4c30f1b0d04540e8f80037b8b6f" target="_blank" class="watch-button">
+  یہاں کلک کریں <span class="arrow">↓</span>
+</a>
+
+</body>
+</html>
